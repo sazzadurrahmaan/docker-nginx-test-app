@@ -1,0 +1,22 @@
+User-agent: *
+Allow: /
+Sitemap: https://wordpressforc-qou7.x-cloud.app/sitemap.xml
+
+# Content Signals (Cloudflare proposal)
+Content-Signal: search=yes, ai-train=no, ai-input=yes
+
+# Explicit AI agent rules
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /

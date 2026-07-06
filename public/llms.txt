@@ -1,0 +1,18 @@
+# Wordpressforc-qou7
+
+> Nutrawell — wellness and nutrition brand site with blog and WooCommerce shop
+
+## Pages
+- [/](/)
+- [/18-2/](/18-2/)
+- [/blog/](/blog/)
+- [/cart/](/cart/)
+- [/category/uncategorized/](/category/uncategorized/)
+- [/cdn-cgi/l/email-protection/](/cdn-cgi/l/email-protection/)
+- [/checkout/](/checkout/)
+- [/hello-world/](/hello-world/)
+- [/my-account/](/my-account/)
+- [/pro-ismail-bhai/](/pro-ismail-bhai/)
+- [/sample-page/](/sample-page/)
+- [/shop/](/shop/)
+- [/test-wordpress-for-astro/](/test-wordpress-for-astro/)

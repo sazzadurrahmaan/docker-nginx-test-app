@@ -1,0 +1,313 @@
+{
+  "generatedAt": "2026-07-06T11:18:02.824Z",
+  "project": "/Users/sazzad/Code/wordpressforc-site",
+  "url": "https://wordpressforc-qou7.x-cloud.app/",
+  "structural": {
+    "kind": "structural",
+    "origin": "https://wordpressforc-qou7.x-cloud.app",
+    "pages": [
+      {
+        "path": "/blog/",
+        "error": "live fetch failed: HTTP 404"
+      },
+      {
+        "path": "/cart/",
+        "mode": "frozen",
+        "textCoverage": 1,
+        "phraseCoverage": 0.824,
+        "stylesheets": {
+          "live": 17,
+          "mirror": 17
+        },
+        "images": {
+          "live": 8,
+          "mirror": 8
+        },
+        "leftoverOrigin": 0,
+        "issues": [
+          "text/section coverage low (82%) — a section may be missing (needs Chromium render?)"
+        ]
+      },
+      {
+        "path": "/18-2/",
+        "mode": "surgical",
+        "textCoverage": 0.999,
+        "phraseCoverage": 0.938,
+        "stylesheets": {
+          "live": 22,
+          "mirror": 22
+        },
+        "images": {
+          "live": 13,
+          "mirror": 13
+        },
+        "leftoverOrigin": 0,
+        "issues": [
+          "no <h1> on the page (heading hierarchy)"
+        ]
+      },
+      {
+        "path": "/",
+        "mode": "frozen",
+        "textCoverage": 1,
+        "phraseCoverage": 0.968,
+        "stylesheets": {
+          "live": 17,
+          "mirror": 17
+        },
+        "images": {
+          "live": 39,
+          "mirror": 51
+        },
+        "leftoverOrigin": 0,
+        "issues": []
+      },
+      {
+        "path": "/cdn-cgi/l/email-protection/",
+        "error": "live fetch failed: HTTP 404"
+      },
+      {
+        "path": "/checkout/",
+        "mode": "frozen",
+        "textCoverage": 1,
+        "phraseCoverage": 0.824,
+        "stylesheets": {
+          "live": 17,
+          "mirror": 17
+        },
+        "images": {
+          "live": 8,
+          "mirror": 8
+        },
+        "leftoverOrigin": 0,
+        "issues": [
+          "text/section coverage low (82%) — a section may be missing (needs Chromium render?)"
+        ]
+      },
+      {
+        "path": "/my-account/",
+        "mode": "frozen",
+        "textCoverage": 1,
+        "phraseCoverage": 0.806,
+        "stylesheets": {
+          "live": 16,
+          "mirror": 16
+        },
+        "images": {
+          "live": 8,
+          "mirror": 8
+        },
+        "leftoverOrigin": 0,
+        "issues": [
+          "text/section coverage low (81%) — a section may be missing (needs Chromium render?)",
+          "2 <h1> elements (should be exactly one)"
+        ]
+      },
+      {
+        "path": "/category/uncategorized/",
+        "mode": "frozen",
+        "textCoverage": 1,
+        "phraseCoverage": 0.813,
+        "stylesheets": {
+          "live": 17,
+          "mirror": 17
+        },
+        "images": {
+          "live": 23,
+          "mirror": 35
+        },
+        "leftoverOrigin": 0,
+        "issues": [
+          "text/section coverage low (81%) — a section may be missing (needs Chromium render?)",
+          "heading levels skip (h1 → h3) — not sequential"
+        ]
+      },
+      {
+        "path": "/hello-world/",
+        "mode": "surgical",
+        "textCoverage": 1,
+        "phraseCoverage": 0.839,
+        "stylesheets": {
+          "live": 16,
+          "mirror": 16
+        },
+        "images": {
+          "live": 13,
+          "mirror": 13
+        },
+        "leftoverOrigin": 0,
+        "issues": [
+          "text/section coverage low (84%) — a section may be missing (needs Chromium render?)"
+        ]
+      },
+      {
+        "path": "/sample-page/",
+        "mode": "frozen",
+        "textCoverage": 1,
+        "phraseCoverage": 0.818,
+        "stylesheets": {
+          "live": 15,
+          "mirror": 15
+        },
+        "images": {
+          "live": 8,
+          "mirror": 8
+        },
+        "leftoverOrigin": 0,
+        "issues": [
+          "text/section coverage low (82%) — a section may be missing (needs Chromium render?)",
+          "2 <h1> elements (should be exactly one)"
+        ]
+      },
+      {
+        "path": "/shop/",
+        "mode": "frozen",
+        "textCoverage": 1,
+        "phraseCoverage": 0.824,
+        "stylesheets": {
+          "live": 16,
+          "mirror": 16
+        },
+        "images": {
+          "live": 8,
+          "mirror": 8
+        },
+        "leftoverOrigin": 0,
+        "issues": [
+          "text/section coverage low (82%) — a section may be missing (needs Chromium render?)"
+        ]
+      },
+      {
+        "path": "/pro-ismail-bhai/",
+        "mode": "frozen",
+        "textCoverage": 1,
+        "phraseCoverage": 0.824,
+        "stylesheets": {
+          "live": 20,
+          "mirror": 20
+        },
+        "images": {
+          "live": 9,
+          "mirror": 9
+        },
+        "leftoverOrigin": 0,
+        "issues": [
+          "text/section coverage low (82%) — a section may be missing (needs Chromium render?)",
+          "2 <h1> elements (should be exactly one)"
+        ]
+      },
+      {
+        "path": "/test-wordpress-for-astro/",
+        "mode": "surgical",
+        "textCoverage": 1,
+        "phraseCoverage": 0.879,
+        "stylesheets": {
+          "live": 16,
+          "mirror": 16
+        },
+        "images": {
+          "live": 12,
+          "mirror": 12
+        },
+        "leftoverOrigin": 0,
+        "issues": [
+          "text/section coverage low (88%) — a section may be missing (needs Chromium render?)",
+          "heading levels skip (h1 → h3) — not sequential"
+        ]
+      }
+    ],
+    "summary": {
+      "pages": 13,
+      "avgPhraseCoverage": 0.851,
+      "pagesWithIssues": 10
+    }
+  },
+  "coverage": {
+    "kind": "coverage",
+    "liveCount": 13,
+    "liveDiscovered": 13,
+    "liveTruncated": false,
+    "capturedCount": 13,
+    "covered": 13,
+    "coverage": 1,
+    "missing": [],
+    "extra": [],
+    "missingByType": {}
+  },
+  "visual": {
+    "kind": "visual",
+    "outDir": "/Users/sazzad/Code/wordpressforc-site/mirror-verify",
+    "pages": [
+      {
+        "path": "/blog/",
+        "mismatchPct": 0,
+        "live": "blog.live.png",
+        "mirror": "blog.mirror.png",
+        "diff": "blog.diff.png"
+      },
+      {
+        "path": "/cart/",
+        "mismatchPct": 0,
+        "live": "cart.live.png",
+        "mirror": "cart.mirror.png",
+        "diff": "cart.diff.png"
+      },
+      {
+        "path": "/18-2/",
+        "mismatchPct": 0.13,
+        "live": "18_2.live.png",
+        "mirror": "18_2.mirror.png",
+        "diff": "18_2.diff.png"
+      },
+      {
+        "path": "/",
+        "mismatchPct": 0,
+        "live": "home.live.png",
+        "mirror": "home.mirror.png",
+        "diff": "home.diff.png"
+      },
+      {
+        "path": "/cdn-cgi/l/email-protection/",
+        "mismatchPct": 0,
+        "live": "cdn_cgi_l_email_protection.live.png",
+        "mirror": "cdn_cgi_l_email_protection.mirror.png",
+        "diff": "cdn_cgi_l_email_protection.diff.png"
+      },
+      {
+        "path": "/checkout/",
+        "mismatchPct": 0,
+        "live": "checkout.live.png",
+        "mirror": "checkout.mirror.png",
+        "diff": "checkout.diff.png"
+      },
+      {
+        "path": "/my-account/",
+        "mismatchPct": 0,
+        "live": "my_account.live.png",
+        "mirror": "my_account.mirror.png",
+        "diff": "my_account.diff.png"
+      },
+      {
+        "path": "/category/uncategorized/",
+        "mismatchPct": 0.11,
+        "live": "category_uncategorized.live.png",
+        "mirror": "category_uncategorized.mirror.png",
+        "diff": "category_uncategorized.diff.png"
+      },
+      {
+        "path": "/hello-world/",
+        "mismatchPct": 0.13,
+        "live": "hello_world.live.png",
+        "mirror": "hello_world.mirror.png",
+        "diff": "hello_world.diff.png"
+      },
+      {
+        "path": "/sample-page/",
+        "mismatchPct": 0,
+        "live": "sample_page.live.png",
+        "mirror": "sample_page.mirror.png",
+        "diff": "sample_page.diff.png"
+      }
+    ]
+  }
+}

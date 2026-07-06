@@ -1,0 +1,4 @@
+node_modules/
+dist/
+.env
+.mirror-asset-cache.json

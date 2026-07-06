@@ -1,0 +1,168 @@
+{
+  "generator": "xch mirror",
+  "generatedAt": "2026-07-06T10:28:24.148Z",
+  "origin": "https://wordpressforc-qou7.x-cloud.app",
+  "renderEngine": "chromium",
+  "pages": 13,
+  "summary": {
+    "surgical": 3,
+    "frozen": 10,
+    "assetsFailed": 2
+  },
+  "content_to_urls": {
+    "post:18": [
+      "/18-2/"
+    ],
+    "post:1": [
+      "/hello-world/"
+    ],
+    "post:13": [
+      "/test-wordpress-for-astro/"
+    ]
+  },
+  "url_to_content": {
+    "/18-2/": {
+      "id": 18,
+      "type": "post",
+      "selector": ".entry-content"
+    },
+    "/hello-world/": {
+      "id": 1,
+      "type": "post",
+      "selector": ".entry-content"
+    },
+    "/test-wordpress-for-astro/": {
+      "id": 13,
+      "type": "post",
+      "selector": ".entry-content"
+    }
+  },
+  "lists": {
+    "posts": []
+  },
+  "assets": {
+    "localized": 128,
+    "failed": 2,
+    "bytes": 7251531,
+    "byKind": {
+      "css": 28,
+      "js": 27,
+      "image": 50,
+      "font": 23
+    },
+    "failures": [
+      {
+        "url": "https://wordpressforc-qou7.x-cloud.app/wp-content/themes/nutrawell/assets/css/%23clip0_704_3841",
+        "reason": "HTTP 404"
+      },
+      {
+        "url": "https://wordpressforc-qou7.x-cloud.app/wp-content/themes/nutrawell/assets/css/%23clip0_704_4520",
+        "reason": "HTTP 404"
+      }
+    ]
+  },
+  "page_index": [
+    {
+      "url": "https://wordpressforc-qou7.x-cloud.app/blog/",
+      "path": "/blog/",
+      "file": "public/blog/index.html",
+      "mode": "frozen",
+      "modified": null
+    },
+    {
+      "url": "https://wordpressforc-qou7.x-cloud.app/cart/",
+      "path": "/cart/",
+      "file": "public/cart/index.html",
+      "mode": "frozen",
+      "modified": "2026-07-06T06:03:58"
+    },
+    {
+      "url": "https://wordpressforc-qou7.x-cloud.app/18-2/",
+      "path": "/18-2/",
+      "file": "public/18-2/index.html",
+      "mode": "surgical",
+      "modified": "2026-07-06T06:24:41",
+      "contentKey": "post:18",
+      "selector": ".entry-content"
+    },
+    {
+      "url": "https://wordpressforc-qou7.x-cloud.app/",
+      "path": "/",
+      "file": "public/index.html",
+      "mode": "frozen",
+      "modified": null
+    },
+    {
+      "url": "https://wordpressforc-qou7.x-cloud.app/cdn-cgi/l/email-protection/",
+      "path": "/cdn-cgi/l/email-protection/",
+      "file": "public/cdn-cgi/l/email-protection/index.html",
+      "mode": "frozen",
+      "modified": null
+    },
+    {
+      "url": "https://wordpressforc-qou7.x-cloud.app/checkout/",
+      "path": "/checkout/",
+      "file": "public/checkout/index.html",
+      "mode": "frozen",
+      "modified": "2026-07-06T06:03:58"
+    },
+    {
+      "url": "https://wordpressforc-qou7.x-cloud.app/my-account/",
+      "path": "/my-account/",
+      "file": "public/my-account/index.html",
+      "mode": "frozen",
+      "modified": "2026-07-06T06:03:58"
+    },
+    {
+      "url": "https://wordpressforc-qou7.x-cloud.app/category/uncategorized/",
+      "path": "/category/uncategorized/",
+      "file": "public/category/uncategorized/index.html",
+      "mode": "frozen",
+      "modified": null
+    },
+    {
+      "url": "https://wordpressforc-qou7.x-cloud.app/hello-world/",
+      "path": "/hello-world/",
+      "file": "public/hello-world/index.html",
+      "mode": "surgical",
+      "modified": "2026-07-06T06:01:59",
+      "contentKey": "post:1",
+      "selector": ".entry-content"
+    },
+    {
+      "url": "https://wordpressforc-qou7.x-cloud.app/sample-page/",
+      "path": "/sample-page/",
+      "file": "public/sample-page/index.html",
+      "mode": "frozen",
+      "modified": "2026-07-06T06:01:59"
+    },
+    {
+      "url": "https://wordpressforc-qou7.x-cloud.app/shop/",
+      "path": "/shop/",
+      "file": "public/shop/index.html",
+      "mode": "frozen",
+      "modified": "2026-07-06T06:03:58"
+    },
+    {
+      "url": "https://wordpressforc-qou7.x-cloud.app/pro-ismail-bhai/",
+      "path": "/pro-ismail-bhai/",
+      "file": "public/pro-ismail-bhai/index.html",
+      "mode": "frozen",
+      "modified": "2026-07-06T10:24:46"
+    },
+    {
+      "url": "https://wordpressforc-qou7.x-cloud.app/test-wordpress-for-astro/",
+      "path": "/test-wordpress-for-astro/",
+      "file": "public/test-wordpress-for-astro/index.html",
+      "mode": "surgical",
+      "modified": "2026-07-06T06:19:15",
+      "contentKey": "post:13",
+      "selector": ".entry-content"
+    }
+  ],
+  "notes": {
+    "surgical": "mode \"surgical\": updates in place on a WordPress edit (content.rendered swapped between sentinels). Reliable for Gutenberg/classic posts.",
+    "frozen": "mode \"frozen\": exact capture; re-run `xch mirror <url>` after a design change.",
+    "agent": "Fix anything in assets.failures, and place sentinels on pages flagged with a \"note\", then run `xch mirror-verify` to measure fidelity."
+  }
+}
